@@ -1,0 +1,14 @@
+{
+    "Servers": {
+        "1": {
+            "Name": "FleetDB",
+            "Group": "Fleet Service",
+            "Host": "postgres",
+            "Port": 5432,
+            "MaintenanceDB": "fleetdb",
+            "Username": "fleet",
+            "SSLMode": "prefer",
+            "PassFile": "/pgpass"
+        }
+    }
+}
